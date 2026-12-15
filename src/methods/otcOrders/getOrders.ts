@@ -52,7 +52,7 @@ export type GetOTCOrdersFunctions = {
    * @param userParams - parameters to get allowance for active orders
    * @param {string} userParams.maker - user to get required allowances for
    * @param {string=} userParams.token - if given `token`, the mapping will contain that token address only
-   * @param {RequestParameters=} requestParams - requestParams passed to fetcher, can include {signal: AbortSignal, timeout: for axios, etc.}
+   * @param {RequestParameters=} requestParams - requestParams passed to fetcher, can include {signal: AbortSignal, timeout: number, etc.}
    * @returns `{Lowercase<Address> => wei number as string}` mapping of token to fillableBalance
    */
   getRequiredBalance: GetRequiredBalance;

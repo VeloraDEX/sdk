@@ -3,12 +3,6 @@ import {
   ApproveTokenFunctions,
 } from './methods/swap/approve';
 import {
-  constructGetBalances,
-  GetBalancesFunctions,
-  isAllowance,
-  Allowance,
-} from './methods/swap/balance';
-import {
   constructGetSpender,
   GetSpenderFunctions,
   AdaptersContractsResult,
@@ -318,7 +312,6 @@ export type { SignableTypedData } from './methods/common/orders/buildOrderData';
 export {
   // swap methods:
   constructApproveToken,
-  constructGetBalances, // getAllowances is inside
   constructGetSpender, // this was getTokenTransferProxy
   constructGetTokens,
   constructBuildTx,
@@ -370,7 +363,6 @@ export {
   constructAxiosFetcher,
   constructFetchFetcher,
   isFetcherError,
-  isAllowance,
   constructToken,
   // custom fetcher
   FetcherError,
@@ -378,7 +370,6 @@ export {
 };
 
 export type {
-  Allowance,
   // contractCaller requirements
   EthersProviderDeps,
   EthersV5ProviderDeps,
@@ -386,7 +377,6 @@ export type {
   MinViemClient,
   // types for swap methods:
   ApproveTokenFunctions,
-  GetBalancesFunctions,
   GetSpenderFunctions,
   AdaptersContractsResult,
   GetAdaptersFunctions,

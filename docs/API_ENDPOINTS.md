@@ -90,8 +90,6 @@ Source: [`src/methods/swap/`](../src/methods/swap/)
 | `/fiat/tokens/{chainId}?category` | `getTokens` | [`token.ts:51`](../src/methods/swap/token.ts#L51) |
 | `/fiat/tokens/all?category` | `getAllTokens` | [`token.ts:72`](../src/methods/swap/token.ts#L72) |
 | `/fiat/tokens/categories` | `getTokenCategories` | [`token.ts:84`](../src/methods/swap/token.ts#L84) |
-| `/users/tokens/{chainId}/{userAddress}` | `getBalances` (deprecated) | [`balance.ts:66`](../src/methods/swap/balance.ts#L66) |
-| `/users/tokens/{chainId}/{userAddress}/{tokenAddressOrSymbol}` | `getBalance` / `getAllowance` (deprecated) | [`balance.ts:85`](../src/methods/swap/balance.ts#L85) |
 
 #### POST
 

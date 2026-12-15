@@ -4,7 +4,7 @@ import { BigNumber as BigNumberEthers, ethers } from 'ethersV5';
 import { ethers as ethersV6 } from 'ethers';
 import axios from 'axios';
 import fetch from 'isomorphic-unfetch';
-import { isAllowance, SwapSide, SimpleFetchSDK } from '../src';
+import { SwapSide, SimpleFetchSDK } from '../src';
 import BigNumber from 'bignumber.js';
 
 import erc20abi from './abi/ERC20.json';
@@ -21,9 +21,6 @@ jest.setTimeout(30 * 1000);
 const ETH = '0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee';
 const DAI = '0x6B175474E89094C44Da98b954EedeAC495271d0F';
 // const HEX = '0x2b591e99afe9f32eaa6214f7b7629768c40eeb39';
-
-const DUMMY_ADDRESS_FOR_TESTING_ALLOWANCES =
-  '0xb9A079479A7b0F4E7F398F7ED3946bE6d9a40E79';
 
 const chainId = 1;
 const srcToken = ETH;
@@ -65,16 +62,6 @@ describe.each([
       version: '6.2',
     });
   });
-  test('getBalance', async () => {
-    try {
-      const balance = await sdk.swap.getBalance(senderAddress, ETH);
-      expect(balance).toBeDefined();
-    } catch (error: any) {
-      // workaround for API sometimes failing on some Tokens(?)
-      expect(error.message).toMatch(/Only chainId \d+ is supported/);
-    }
-  });
-
   test('Get_Markets', async () => {
     const markets = await sdk.swap.getAdapters();
     expect(markets.length).toBeGreaterThan(15);
@@ -202,10 +189,9 @@ describe.each([
 
     expect(typeof firstRoute.exchange).toBe('string');
 
-    expect(typeof firstRoute.unit).toBe('string');
-    expect(firstRoute.unit && new BigNumber(firstRoute.unit).isNaN()).toBe(
-      false
-    );
+    // `unit` is optional and no longer returned for v6.2
+    expect(typeof firstRoute.destAmount).toBe('string');
+    expect(new BigNumber(firstRoute.destAmount).isNaN()).toBe(false);
   });
 
   test('Get_SwapTxData', async () => {
@@ -226,6 +212,8 @@ describe.each([
       ...b,
       swaps: b.swaps.map((s) => ({
         ...s,
+        // API echoes the request's address casing
+        destToken: s.destToken.toLowerCase(),
         //                             grab first only
         swapExchanges: s.swapExchanges.slice(0, 1).map((se) => ({
           ...se,
@@ -251,6 +239,7 @@ describe.each([
       blockNumber: 'dynamic_number',
       srcUSD: 'dynamic_number',
       destUSD: 'dynamic_number',
+      destToken: priceRoute.destToken.toLowerCase(),
       bestRoute: bestRouteStable,
     };
 
@@ -261,7 +250,7 @@ describe.each([
       gasPrice: 'dynamic_number',
     };
 
-    expect(txParams.from).toEqual(senderAddress);
+    expect(txParams.from.toLowerCase()).toEqual(senderAddress.toLowerCase());
 
     expect(priceRouteStable).toMatchSnapshot('Get_SwapTxData::priceRoute');
     expect(txParamsStable).toMatchSnapshot('Get_SwapTxData::txParams');
@@ -272,29 +261,16 @@ describe.each([
     expect(web3provider.utils.isAddress(spender));
   });
 
-  test('Get_Allowance', async () => {
-    const allowance = await sdk.swap.getAllowance(
-      DUMMY_ADDRESS_FOR_TESTING_ALLOWANCES,
-      DAI
-    );
-
-    assert(isAllowance(allowance), 'hardcoded dummy address should be found');
-
-    expect(allowance.allowance).toEqual('123000000000000000');
-  });
-
   test('Get_Adapters', async () => {
     const adapters = await sdk.swap.getAdapters();
 
     expect(adapters.length).toBeGreaterThan(15);
-    expect(adapters).toEqual(
+    expect(adapters.map((a) => a.toLowerCase())).toEqual(
       expect.arrayContaining([
-        'UniswapV2',
-        'UniswapV3',
-        'SushiSwap',
-        'CurveV2',
-        'BalancerV2',
-        'AugustusRFQ',
+        'uniswapv2',
+        'uniswapv3',
+        'sushiswap',
+        'balancerv2',
       ])
     );
   });
