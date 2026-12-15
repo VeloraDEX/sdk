@@ -170,14 +170,16 @@ describe('constructFetchFetcher', () => {
     const addListener = jest.spyOn(signal, 'addEventListener');
     const removeListener = jest.spyOn(signal, 'removeEventListener');
     const clearTimer = jest.spyOn(global, 'clearTimeout');
+    try {
+      await get(fetchFetcher, '/json', { signal, timeout: 10_000 });
 
-    await get(fetchFetcher, '/json', { signal, timeout: 10_000 });
-
-    const onAbort = addListener.mock.calls[0]?.[1];
-    expect(onAbort).toBeDefined();
-    expect(removeListener).toHaveBeenCalledWith('abort', onAbort);
-    expect(clearTimer).toHaveBeenCalled();
-    clearTimer.mockRestore();
+      const onAbort = addListener.mock.calls[0]?.[1];
+      expect(onAbort).toBeDefined();
+      expect(removeListener).toHaveBeenCalledWith('abort', onAbort);
+      expect(clearTimer).toHaveBeenCalled();
+    } finally {
+      clearTimer.mockRestore();
+    }
   });
 
   test('types `timeout` as milliseconds', () => {
