@@ -101,11 +101,7 @@ function signalWithTimeout(
     return { signal: controller.signal, cleanup: noop };
   }
 
-  const timer = setTimeout(
-    () =>
-      controller.abort(new DOMException('signal timed out', 'TimeoutError')),
-    timeout
-  );
+  const timer = setTimeout(() => controller.abort(timeoutError()), timeout);
   const onAbort = () => controller.abort(signal?.reason);
   signal?.addEventListener('abort', onAbort, { once: true });
 
@@ -116,4 +112,11 @@ function signalWithTimeout(
       signal?.removeEventListener('abort', onAbort);
     },
   };
+}
+
+// not a DOMException: React Native, for example, has no global DOMException
+function timeoutError(): Error {
+  const error = new Error('signal timed out');
+  error.name = 'TimeoutError';
+  return error;
 }

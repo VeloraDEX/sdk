@@ -150,6 +150,21 @@ describe('constructFetchFetcher', () => {
     expect(error).toMatchObject({ hasResponse: false });
   });
 
+  test('times out where there is no global DOMException', async () => {
+    const original = globalThis.DOMException;
+    // @ts-expect-error simulating runtimes such as React Native
+    delete globalThis.DOMException;
+    try {
+      const { error } = await outcome(fetchFetcher, '/slow', { timeout: 50 });
+      expect(error).toMatchObject({
+        message: 'signal timed out',
+        hasResponse: false,
+      });
+    } finally {
+      globalThis.DOMException = original;
+    }
+  });
+
   test('releases the timer and caller-signal listener once the request ends', async () => {
     const { signal } = new AbortController();
     const addListener = jest.spyOn(signal, 'addEventListener');
