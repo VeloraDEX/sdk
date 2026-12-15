@@ -6,7 +6,7 @@
 
 # Interface: OverridesBase
 
-Defined in: [src/types.ts:75](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L75)
+Defined in: [src/types.ts:81](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L81)
 
 ## Extended by
 
@@ -19,7 +19,7 @@ Defined in: [src/types.ts:75](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **from?**: `string`
 
-Defined in: [src/types.ts:76](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L76)
+Defined in: [src/types.ts:82](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L82)
 
 ***
 
@@ -27,7 +27,7 @@ Defined in: [src/types.ts:76](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **gas?**: `number`
 
-Defined in: [src/types.ts:80](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L80)
+Defined in: [src/types.ts:86](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L86)
 
 ***
 
@@ -35,7 +35,7 @@ Defined in: [src/types.ts:80](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **gasPrice?**: `string`
 
-Defined in: [src/types.ts:77](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L77)
+Defined in: [src/types.ts:83](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L83)
 
 ***
 
@@ -43,7 +43,7 @@ Defined in: [src/types.ts:77](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **maxFeePerGas?**: `string`
 
-Defined in: [src/types.ts:78](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L78)
+Defined in: [src/types.ts:84](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L84)
 
 ***
 
@@ -51,7 +51,7 @@ Defined in: [src/types.ts:78](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **maxPriorityFeePerGas?**: `string`
 
-Defined in: [src/types.ts:79](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L79)
+Defined in: [src/types.ts:85](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L85)
 
 ***
 
@@ -59,4 +59,4 @@ Defined in: [src/types.ts:79](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **value?**: `string` \| `number`
 
-Defined in: [src/types.ts:81](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L81)
+Defined in: [src/types.ts:87](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L87)

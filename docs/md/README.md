@@ -184,14 +184,14 @@ const sdk = constructFullSDK({
 
 For bundle-size savvy developers, you can construct a lightweight version of the SDK and bring only the functions you need.
 
-e.g. for only getting rates and allowances:
+e.g. for only getting rates and the token spender address:
 
 ```typescript
 import {
   constructPartialSDK,
   constructFetchFetcher,
   constructGetRate,
-  constructGetBalances,
+  constructGetSpender,
 } from '@velora-dex/sdk';
 
 const fetcher = constructFetchFetcher(window.fetch);
@@ -202,11 +202,11 @@ const sdk = constructPartialSDK(
     fetcher,
   },
   constructGetRate,
-  constructGetBalances
+  constructGetSpender
 );
 
 const priceRoute = await sdk.getRate(params);
-const allowance = await sdk.getAllowance(userAddress, tokenAddress);
+const spender = await sdk.getSpender();
 ```
 
 ---

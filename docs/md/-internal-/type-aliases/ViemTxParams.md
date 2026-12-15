@@ -8,7 +8,7 @@
 
 > **ViemTxParams** = `object` & \{ `maxFeePerGas?`: `bigint`; `maxPriorityFeePerGas?`: `bigint`; \} \| \{ `gasPrice?`: `bigint`; \}
 
-Defined in: [src/helpers/providers/viem.ts:153](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/viem.ts#L153)
+Defined in: [src/helpers/providers/viem.ts:154](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/viem.ts#L154)
 
 ## Type Declaration
 

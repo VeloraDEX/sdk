@@ -10,7 +10,7 @@
 
 > **constructSimpleSDK**(`options`): [`SimpleFetchSDK`](../type-aliases/SimpleFetchSDK.md)
 
-Defined in: [src/sdk/simple.ts:200](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L200)
+Defined in: [src/sdk/simple.ts:195](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L195)
 
 ### Parameters
 
@@ -30,7 +30,7 @@ construct SDK with methods that fetch from API and optionally with blockchain pr
 
 > **constructSimpleSDK**(`options`, `providerOptions`): [`SimpleSDK`](../type-aliases/SimpleSDK.md)
 
-Defined in: [src/sdk/simple.ts:202](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L202)
+Defined in: [src/sdk/simple.ts:197](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L197)
 
 ### Parameters
 

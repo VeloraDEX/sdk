@@ -8,7 +8,7 @@
 
 > **txParamsToViemTxParams**(`txParams`): [`ViemTxParams`](../-internal-/type-aliases/ViemTxParams.md)
 
-Defined in: [src/helpers/providers/viem.ts:164](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/viem.ts#L164)
+Defined in: [src/helpers/providers/viem.ts:165](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/viem.ts#L165)
 
 ## Parameters
 

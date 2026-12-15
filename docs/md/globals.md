@@ -21,7 +21,6 @@
 ## Interfaces
 
 - [AdaptersContractsResult](interfaces/AdaptersContractsResult.md)
-- [Allowance](interfaces/Allowance.md)
 - [BuildOrderDataInput](interfaces/BuildOrderDataInput.md)
 - [ConstructFetchInput](interfaces/ConstructFetchInput.md)
 - [ConstructProviderFetchInput](interfaces/ConstructProviderFetchInput.md)
@@ -110,7 +109,6 @@
 - [GetAdaptersFunctions](type-aliases/GetAdaptersFunctions.md)
 - [GetAgentsListFunctions](type-aliases/GetAgentsListFunctions.md)
 - [GetAllTokens](type-aliases/GetAllTokens.md)
-- [~~GetBalancesFunctions~~](type-aliases/GetBalancesFunctions.md)
 - [GetBridgeRoutesFunctions](type-aliases/GetBridgeRoutesFunctions.md)
 - [GetDeltaContractFunctions](type-aliases/GetDeltaContractFunctions.md)
 - [GetDeltaOrdersFunctions](type-aliases/GetDeltaOrdersFunctions.md)
@@ -222,7 +220,6 @@
 - [constructFullSDK](functions/constructFullSDK.md)
 - [constructGetAdapters](functions/constructGetAdapters.md)
 - [constructGetAgentsList](functions/constructGetAgentsList.md)
-- [~~constructGetBalances~~](functions/constructGetBalances.md)
 - [constructGetBridgeRoutes](functions/constructGetBridgeRoutes.md)
 - [constructGetDeltaContract](functions/constructGetDeltaContract.md)
 - [constructGetDeltaOrders](functions/constructGetDeltaOrders.md)
@@ -255,7 +252,6 @@
 - [constructToken](functions/constructToken.md)
 - [constructViemContractCaller](functions/constructViemContractCaller.md)
 - [constructWeb3ContractCaller](functions/constructWeb3ContractCaller.md)
-- [isAllowance](functions/isAllowance.md)
 - [isFetcherError](functions/isFetcherError.md)
 - [txParamsToViemTxParams](functions/txParamsToViemTxParams.md)
 

@@ -8,7 +8,7 @@
 
 > **FillOTCOrcer**\<`T`\> = (`orderFillData`, `overrides?`, `requestParams?`) => `Promise`\<`T`\>
 
-Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:42](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L42)
+Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:43](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L43)
 
 ## Type Parameters
 

@@ -6,7 +6,7 @@
 
 # Interface: ConstructFetchInput
 
-Defined in: [src/types.ts:71](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L71)
+Defined in: [src/types.ts:77](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L77)
 
 ## Extends
 
@@ -22,7 +22,7 @@ Defined in: [src/types.ts:71](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **apiURL?**: `string`
 
-Defined in: [src/types.ts:38](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L38)
+Defined in: [src/types.ts:39](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L39)
 
 #### Inherited from
 
@@ -34,7 +34,7 @@ Defined in: [src/types.ts:38](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **chainId**: `number`
 
-Defined in: [src/types.ts:40](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L40)
+Defined in: [src/types.ts:41](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L41)
 
 #### Inherited from
 
@@ -46,7 +46,7 @@ Defined in: [src/types.ts:40](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **fetcher**: [`FetcherFunction`](../type-aliases/FetcherFunction.md)
 
-Defined in: [src/types.ts:72](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L72)
+Defined in: [src/types.ts:78](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L78)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/types.ts:72](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **version?**: [`APIVersion`](../type-aliases/APIVersion.md)
 
-Defined in: [src/types.ts:39](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L39)
+Defined in: [src/types.ts:40](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L40)
 
 #### Inherited from
 

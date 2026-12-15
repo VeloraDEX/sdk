@@ -6,7 +6,7 @@
 
 # Interface: FetcherPostInput\<URL\>
 
-Defined in: [src/types.ts:55](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L55)
+Defined in: [src/types.ts:61](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L61)
 
 ## Extends
 
@@ -24,7 +24,7 @@ Defined in: [src/types.ts:55](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **data**: [`Record`](../type-aliases/Record.md)\<`string`, `any`\>
 
-Defined in: [src/types.ts:58](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L58)
+Defined in: [src/types.ts:64](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L64)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/types.ts:58](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **headers?**: [`Record`](../type-aliases/Record.md)\<`string`, `string`\>
 
-Defined in: [src/types.ts:48](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L48)
+Defined in: [src/types.ts:54](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L54)
 
 #### Inherited from
 
@@ -44,7 +44,7 @@ Defined in: [src/types.ts:48](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **method**: `"POST"`
 
-Defined in: [src/types.ts:57](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L57)
+Defined in: [src/types.ts:63](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L63)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/types.ts:57](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **requestParams?**: [`RequestParameters`](../type-aliases/RequestParameters.md)
 
-Defined in: [src/types.ts:49](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L49)
+Defined in: [src/types.ts:55](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L55)
 
 #### Inherited from
 
@@ -64,7 +64,7 @@ Defined in: [src/types.ts:49](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **url**: `URL`
 
-Defined in: [src/types.ts:47](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L47)
+Defined in: [src/types.ts:53](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L53)
 
 #### Inherited from
 

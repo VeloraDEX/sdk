@@ -8,4 +8,4 @@
 
 > **BlockTag** = `string` \| `number` \| `"latest"` \| `"pending"` \| `"earliest"` \| `"genesis"`
 
-Defined in: [src/types.ts:84](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L84)
+Defined in: [src/types.ts:90](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L90)

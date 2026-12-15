@@ -6,7 +6,7 @@
 
 # Interface: ConstructBaseInput
 
-Defined in: [src/types.ts:37](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L37)
+Defined in: [src/types.ts:38](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L38)
 
 ## Extended by
 
@@ -18,7 +18,7 @@ Defined in: [src/types.ts:37](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **apiURL?**: `string`
 
-Defined in: [src/types.ts:38](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L38)
+Defined in: [src/types.ts:39](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L39)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/types.ts:38](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **chainId**: `number`
 
-Defined in: [src/types.ts:40](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L40)
+Defined in: [src/types.ts:41](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L41)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [src/types.ts:40](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **version?**: [`APIVersion`](../../type-aliases/APIVersion.md)
 
-Defined in: [src/types.ts:39](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L39)
+Defined in: [src/types.ts:40](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L40)

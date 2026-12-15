@@ -8,7 +8,7 @@
 
 > **APIVersion** = [`EnumerateLiteral`](../-internal-/type-aliases/EnumerateLiteral.md)\<*typeof* [`ParaSwapVersion`](../-internal-/enumerations/ParaSwapVersion.md)\>
 
-Defined in: [src/types.ts:35](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L35)
+Defined in: [src/types.ts:36](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L36)
 
 ## Description
 

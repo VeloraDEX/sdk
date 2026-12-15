@@ -8,7 +8,7 @@
 
 > **FillOTCOrderFunctions**\<`T`\> = `object`
 
-Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:15](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L15)
+Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:16](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L16)
 
 ## Type Parameters
 
@@ -22,4 +22,4 @@ Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:15](https://github.com/p
 
 > **fillOTCOrder**: [`FillOTCOrcer`](../-internal-/type-aliases/FillOTCOrcer.md)\<`T`\>
 
-Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:16](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L16)
+Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:17](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L17)

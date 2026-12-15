@@ -6,7 +6,7 @@
 
 # Interface: TxSendOverrides
 
-Defined in: [src/types.ts:89](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L89)
+Defined in: [src/types.ts:95](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L95)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/types.ts:89](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **from?**: `string`
 
-Defined in: [src/types.ts:76](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L76)
+Defined in: [src/types.ts:82](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L82)
 
 #### Inherited from
 
@@ -30,7 +30,7 @@ Defined in: [src/types.ts:76](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **gas?**: `number`
 
-Defined in: [src/types.ts:80](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L80)
+Defined in: [src/types.ts:86](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L86)
 
 #### Inherited from
 
@@ -42,7 +42,7 @@ Defined in: [src/types.ts:80](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **gasPrice?**: `string`
 
-Defined in: [src/types.ts:77](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L77)
+Defined in: [src/types.ts:83](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L83)
 
 #### Inherited from
 
@@ -54,7 +54,7 @@ Defined in: [src/types.ts:77](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **maxFeePerGas?**: `string`
 
-Defined in: [src/types.ts:78](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L78)
+Defined in: [src/types.ts:84](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L84)
 
 #### Inherited from
 
@@ -66,7 +66,7 @@ Defined in: [src/types.ts:78](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **maxPriorityFeePerGas?**: `string`
 
-Defined in: [src/types.ts:79](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L79)
+Defined in: [src/types.ts:85](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L85)
 
 #### Inherited from
 
@@ -78,7 +78,7 @@ Defined in: [src/types.ts:79](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **nonce?**: `number`
 
-Defined in: [src/types.ts:90](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L90)
+Defined in: [src/types.ts:96](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L96)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [src/types.ts:90](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **value?**: `string` \| `number`
 
-Defined in: [src/types.ts:81](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L81)
+Defined in: [src/types.ts:87](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L87)
 
 #### Inherited from
 

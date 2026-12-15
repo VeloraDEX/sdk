@@ -8,7 +8,7 @@
 
 > **constructEthersV6ContractCaller**(`__namedParameters`, `account?`): [`ContractCallerFunctions`](../interfaces/ContractCallerFunctions.md)\<[`ContractTransactionResponse`](../-internal-/classes/ContractTransactionResponse.md)\>
 
-Defined in: [src/helpers/providers/ethersV6.ts:23](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethersV6.ts#L23)
+Defined in: [src/helpers/providers/ethersV6.ts:24](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethersV6.ts#L24)
 
 ## Parameters
 

@@ -8,7 +8,7 @@
 
 > **SimpleSDK** = `object` & [`Required`](../-internal-/type-aliases/Required.md)\<[`ConstructBaseInput`](../-internal-/interfaces/ConstructBaseInput.md)\>
 
-Defined in: [src/sdk/simple.ts:147](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L147)
+Defined in: [src/sdk/simple.ts:142](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L142)
 
 ## Type Declaration
 

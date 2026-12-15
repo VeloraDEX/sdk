@@ -8,7 +8,7 @@
 
 > **ExtraFetchParams** = `object`
 
-Defined in: [src/types.ts:66](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L66)
+Defined in: [src/types.ts:72](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L72)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [src/types.ts:66](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **apiKey?**: `string`
 
-Defined in: [src/types.ts:67](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L67)
+Defined in: [src/types.ts:73](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L73)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/types.ts:67](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **headers?**: [`Record`](../-internal-/type-aliases/Record.md)\<`string`, `string`\>
 
-Defined in: [src/types.ts:68](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L68)
+Defined in: [src/types.ts:74](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L74)

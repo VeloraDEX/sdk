@@ -8,7 +8,7 @@
 
 > **SimpleFetchSDK** = `object` & [`Required`](../-internal-/type-aliases/Required.md)\<[`ConstructBaseInput`](../-internal-/interfaces/ConstructBaseInput.md)\>
 
-Defined in: [src/sdk/simple.ts:138](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L138)
+Defined in: [src/sdk/simple.ts:133](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L133)
 
 ## Type Declaration
 

@@ -8,7 +8,7 @@
 
 > **PaginatedResponse**\<`T`\> = `object`
 
-Defined in: [src/types.ts:276](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L276)
+Defined in: [src/types.ts:272](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L272)
 
 ## Description
 
@@ -26,7 +26,7 @@ Standard pagination envelope returned by paginated API endpoints.
 
 > **data**: `T`[]
 
-Defined in: [src/types.ts:277](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L277)
+Defined in: [src/types.ts:273](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L273)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/types.ts:277](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **hasMore**: `boolean`
 
-Defined in: [src/types.ts:281](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L281)
+Defined in: [src/types.ts:277](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L277)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/types.ts:281](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **limit**: `number`
 
-Defined in: [src/types.ts:280](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L280)
+Defined in: [src/types.ts:276](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L276)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/types.ts:280](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **page**: `number`
 
-Defined in: [src/types.ts:279](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L279)
+Defined in: [src/types.ts:275](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L275)
 
 ***
 
@@ -58,4 +58,4 @@ Defined in: [src/types.ts:279](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **total**: `number`
 
-Defined in: [src/types.ts:278](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L278)
+Defined in: [src/types.ts:274](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L274)

@@ -6,7 +6,7 @@
 
 # Interface: JsonFragmentType
 
-Defined in: [src/types.ts:201](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L201)
+Defined in: [src/types.ts:197](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L197)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/types.ts:201](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > `readonly` `optional` **components?**: readonly `JsonFragmentType`[]
 
-Defined in: [src/types.ts:225](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L225)
+Defined in: [src/types.ts:221](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L221)
 
 The components for a tuple.
 
@@ -24,7 +24,7 @@ The components for a tuple.
 
 > `readonly` `optional` **indexed?**: `boolean`
 
-Defined in: [src/types.ts:210](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L210)
+Defined in: [src/types.ts:206](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L206)
 
 If the parameter is indexed.
 
@@ -34,7 +34,7 @@ If the parameter is indexed.
 
 > `readonly` `optional` **internalType?**: `string`
 
-Defined in: [src/types.ts:220](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L220)
+Defined in: [src/types.ts:216](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L216)
 
 The internal Solidity type.
 
@@ -44,7 +44,7 @@ The internal Solidity type.
 
 > `readonly` `optional` **name?**: `string`
 
-Defined in: [src/types.ts:205](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L205)
+Defined in: [src/types.ts:201](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L201)
 
 The parameter name.
 
@@ -54,6 +54,6 @@ The parameter name.
 
 > `readonly` `optional` **type?**: `string`
 
-Defined in: [src/types.ts:215](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L215)
+Defined in: [src/types.ts:211](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L211)
 
 The type of the parameter.

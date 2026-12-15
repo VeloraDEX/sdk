@@ -8,7 +8,7 @@
 
 > **AnyFunction** = (...`args`) => `any`
 
-Defined in: [src/types.ts:198](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L198)
+Defined in: [src/types.ts:194](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L194)
 
 ## Parameters
 

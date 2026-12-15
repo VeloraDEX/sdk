@@ -8,7 +8,7 @@
 
 > **SwapApiResponse** = `object`
 
-Defined in: [src/types.ts:187](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L187)
+Defined in: [src/types.ts:183](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L183)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [src/types.ts:187](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **priceRoute**: [`OptimalRate`](../../type-aliases/OptimalRate.md)
 
-Defined in: [src/types.ts:188](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L188)
+Defined in: [src/types.ts:184](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L184)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/types.ts:188](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **txParams**: [`Omit`](Omit.md)\<[`TransactionParams`](../../interfaces/TransactionParams.md), `"gas"`\>
 
-Defined in: [src/types.ts:189](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L189)
+Defined in: [src/types.ts:185](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L185)

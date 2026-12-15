@@ -6,7 +6,7 @@
 
 # Interface: ConstructProviderFetchInput\<T, D\>
 
-Defined in: [src/types.ts:127](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L127)
+Defined in: [src/types.ts:135](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L135)
 
 ## Extends
 
@@ -28,7 +28,7 @@ Defined in: [src/types.ts:127](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > `optional` **apiURL?**: `string`
 
-Defined in: [src/types.ts:38](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L38)
+Defined in: [src/types.ts:39](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L39)
 
 #### Inherited from
 
@@ -40,7 +40,7 @@ Defined in: [src/types.ts:38](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **chainId**: `number`
 
-Defined in: [src/types.ts:40](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L40)
+Defined in: [src/types.ts:41](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L41)
 
 #### Inherited from
 
@@ -52,7 +52,7 @@ Defined in: [src/types.ts:40](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **contractCaller**: [`Pick`](../-internal-/type-aliases/Pick.md)\<[`ContractCallerFunctions`](ContractCallerFunctions.md)\<`T`\>, `D`\>
 
-Defined in: [src/types.ts:131](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L131)
+Defined in: [src/types.ts:139](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L139)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/types.ts:131](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **fetcher**: [`FetcherFunction`](../type-aliases/FetcherFunction.md)
 
-Defined in: [src/types.ts:72](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L72)
+Defined in: [src/types.ts:78](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L78)
 
 #### Inherited from
 
@@ -72,7 +72,7 @@ Defined in: [src/types.ts:72](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **version?**: [`APIVersion`](../type-aliases/APIVersion.md)
 
-Defined in: [src/types.ts:39](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L39)
+Defined in: [src/types.ts:40](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L40)
 
 #### Inherited from
 

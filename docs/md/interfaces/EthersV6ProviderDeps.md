@@ -6,7 +6,7 @@
 
 # Interface: EthersV6ProviderDeps
 
-Defined in: [src/helpers/providers/ethersV6.ts:18](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethersV6.ts#L18)
+Defined in: [src/helpers/providers/ethersV6.ts:19](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethersV6.ts#L19)
 
 ## Properties
 
@@ -14,12 +14,12 @@ Defined in: [src/helpers/providers/ethersV6.ts:18](https://github.com/paraswap/p
 
 > **EthersV6Contract**: *typeof* [`Contract`](../-internal-/classes/Contract-1.md)
 
-Defined in: [src/helpers/providers/ethersV6.ts:20](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethersV6.ts#L20)
+Defined in: [src/helpers/providers/ethersV6.ts:21](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethersV6.ts#L21)
 
 ***
 
 ### ethersV6ProviderOrSigner
 
-> **ethersV6ProviderOrSigner**: [`ContractRunner`](../-internal-/interfaces/ContractRunner.md) \| [`Signer`](../-internal-/interfaces/Signer.md)
+> **ethersV6ProviderOrSigner**: [`Signer`](../-internal-/interfaces/Signer.md) \| [`ContractRunner`](../-internal-/interfaces/ContractRunner.md)
 
-Defined in: [src/helpers/providers/ethersV6.ts:19](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethersV6.ts#L19)
+Defined in: [src/helpers/providers/ethersV6.ts:20](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethersV6.ts#L20)

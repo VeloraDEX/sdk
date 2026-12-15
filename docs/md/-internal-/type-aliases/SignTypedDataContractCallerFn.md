@@ -8,7 +8,7 @@
 
 > **SignTypedDataContractCallerFn** = (`typedData`) => `Promise`\<`string`\>
 
-Defined in: [src/types.ts:117](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L117)
+Defined in: [src/types.ts:125](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L125)
 
 ## Parameters
 

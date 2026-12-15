@@ -6,7 +6,7 @@
 
 # Interface: ContractCallInput\<T\>
 
-Defined in: [src/types.ts:93](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L93)
+Defined in: [src/types.ts:99](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L99)
 
 ## Extended by
 
@@ -25,7 +25,7 @@ Defined in: [src/types.ts:93](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **abi**: readonly [`JsonFragment`](JsonFragment-2.md)[]
 
-Defined in: [src/types.ts:95](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L95)
+Defined in: [src/types.ts:101](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L101)
 
 ***
 
@@ -33,7 +33,7 @@ Defined in: [src/types.ts:95](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **address**: `string`
 
-Defined in: [src/types.ts:94](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L94)
+Defined in: [src/types.ts:100](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L100)
 
 ***
 
@@ -41,7 +41,7 @@ Defined in: [src/types.ts:94](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **args**: `any`[]
 
-Defined in: [src/types.ts:97](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L97)
+Defined in: [src/types.ts:103](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L103)
 
 ***
 
@@ -49,4 +49,4 @@ Defined in: [src/types.ts:97](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **contractMethod**: `T`
 
-Defined in: [src/types.ts:96](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L96)
+Defined in: [src/types.ts:102](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L102)

@@ -8,7 +8,7 @@
 
 > **EnumerateLiteral**\<`T`\> = `` { [K in keyof T]: T[K] extends `${infer n}` ? n : never } ``\[keyof `T`\]
 
-Defined in: [src/types.ts:27](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L27)
+Defined in: [src/types.ts:28](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L28)
 
 ## Type Parameters
 

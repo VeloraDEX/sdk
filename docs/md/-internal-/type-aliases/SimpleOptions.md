@@ -8,4 +8,4 @@
 
 > **SimpleOptions** = [`ConstructBaseInput`](../interfaces/ConstructBaseInput.md) & [`FetcherOptions`](FetcherOptions.md)
 
-Defined in: [src/sdk/simple.ts:163](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L163)
+Defined in: [src/sdk/simple.ts:158](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L158)

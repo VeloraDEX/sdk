@@ -6,7 +6,7 @@
 
 # Interface: ContractCallStaticInput\<T\>
 
-Defined in: [src/types.ts:100](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L100)
+Defined in: [src/types.ts:106](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L106)
 
 ## Extends
 
@@ -24,7 +24,7 @@ Defined in: [src/types.ts:100](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **abi**: readonly [`JsonFragment`](JsonFragment-2.md)[]
 
-Defined in: [src/types.ts:95](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L95)
+Defined in: [src/types.ts:101](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L101)
 
 #### Inherited from
 
@@ -36,7 +36,7 @@ Defined in: [src/types.ts:95](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **address**: `string`
 
-Defined in: [src/types.ts:94](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L94)
+Defined in: [src/types.ts:100](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L100)
 
 #### Inherited from
 
@@ -48,7 +48,7 @@ Defined in: [src/types.ts:94](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **args**: `any`[]
 
-Defined in: [src/types.ts:97](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L97)
+Defined in: [src/types.ts:103](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L103)
 
 #### Inherited from
 
@@ -60,7 +60,7 @@ Defined in: [src/types.ts:97](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **contractMethod**: `T`
 
-Defined in: [src/types.ts:96](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L96)
+Defined in: [src/types.ts:102](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L102)
 
 #### Inherited from
 
@@ -72,4 +72,4 @@ Defined in: [src/types.ts:96](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **overrides**: [`StaticCallOverrides`](StaticCallOverrides.md)
 
-Defined in: [src/types.ts:102](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L102)
+Defined in: [src/types.ts:108](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L108)

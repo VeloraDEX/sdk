@@ -8,4 +8,4 @@
 
 > **ApiToken** = [`Prettify`](Prettify.md)\<[`MarkRequired`](MarkRequired.md)\<[`Omit`](Omit.md)\<[`Token`](../../type-aliases/Token.md), `"allowance"` \| `"balance"`\>, `"symbol"` \| `"name"`\>\>
 
-Defined in: [src/types.ts:171](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L171)
+Defined in: [src/types.ts:167](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L167)

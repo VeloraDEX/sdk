@@ -8,7 +8,7 @@
 
 > **SimpleSDKProviderOptions** = [`EthersProviderDeps`](EthersProviderDeps.md) \| \{ `web3`: [`Web3`](../-internal-/classes/Web3.md); \} \| \{ `viemClient`: [`MinViemClient`](MinViemClient.md); \} & `object`
 
-Defined in: [src/sdk/simple.ts:165](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L165)
+Defined in: [src/sdk/simple.ts:160](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L160)
 
 ## Type Declaration
 

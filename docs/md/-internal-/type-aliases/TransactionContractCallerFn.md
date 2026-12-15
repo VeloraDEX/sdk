@@ -8,7 +8,7 @@
 
 > **TransactionContractCallerFn**\<`T`\> = \<`M`\>(`params`) => `Promise`\<`T`\>
 
-Defined in: [src/types.ts:114](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L114)
+Defined in: [src/types.ts:122](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L122)
 
 ## Type Parameters
 

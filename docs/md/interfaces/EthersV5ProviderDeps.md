@@ -6,7 +6,7 @@
 
 # Interface: EthersV5ProviderDeps
 
-Defined in: [src/helpers/providers/ethers.ts:28](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethers.ts#L28)
+Defined in: [src/helpers/providers/ethers.ts:29](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethers.ts#L29)
 
 ## Properties
 
@@ -14,12 +14,12 @@ Defined in: [src/helpers/providers/ethers.ts:28](https://github.com/paraswap/par
 
 > **EthersContract**: *typeof* [`Contract`](../-internal-/classes/Contract.md)
 
-Defined in: [src/helpers/providers/ethers.ts:30](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethers.ts#L30)
+Defined in: [src/helpers/providers/ethers.ts:31](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethers.ts#L31)
 
 ***
 
 ### ethersProviderOrSigner
 
-> **ethersProviderOrSigner**: [`BaseProvider`](../-internal-/classes/BaseProvider.md) \| [`Signer`](../-internal-/classes/Signer.md)
+> **ethersProviderOrSigner**: [`Signer`](../-internal-/classes/Signer.md) \| [`BaseProvider`](../-internal-/classes/BaseProvider.md)
 
-Defined in: [src/helpers/providers/ethers.ts:29](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethers.ts#L29)
+Defined in: [src/helpers/providers/ethers.ts:30](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethers.ts#L30)

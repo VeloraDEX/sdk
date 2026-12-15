@@ -60,7 +60,7 @@ This will contain the data of the message or the init of a contract.
 
 ### gasLimit?
 
-> `optional` **gasLimit?**: [`Numbers`](../type-aliases/Numbers.md) \| `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\>
+> `optional` **gasLimit?**: `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\> \| [`Numbers`](../type-aliases/Numbers.md)
 
 Defined in: node\_modules/.pnpm/web3-eth-accounts@4.2.1/node\_modules/web3-eth-accounts/lib/commonjs/tx/types.d.ts:93
 
@@ -89,7 +89,7 @@ transactions and should always be undefined for this specific transaction type.
 
 ### maxFeePerGas?
 
-> `optional` **maxFeePerGas?**: [`Numbers`](../type-aliases/Numbers.md) \| `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\>
+> `optional` **maxFeePerGas?**: `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\> \| [`Numbers`](../type-aliases/Numbers.md)
 
 Defined in: node\_modules/.pnpm/web3-eth-accounts@4.2.1/node\_modules/web3-eth-accounts/lib/commonjs/tx/types.d.ts:152
 
@@ -99,7 +99,7 @@ The maximum total fee
 
 ### maxPriorityFeePerGas?
 
-> `optional` **maxPriorityFeePerGas?**: [`Numbers`](../type-aliases/Numbers.md) \| `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\>
+> `optional` **maxPriorityFeePerGas?**: `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\> \| [`Numbers`](../type-aliases/Numbers.md)
 
 Defined in: node\_modules/.pnpm/web3-eth-accounts@4.2.1/node\_modules/web3-eth-accounts/lib/commonjs/tx/types.d.ts:148
 
@@ -109,7 +109,7 @@ The maximum inclusion fee per gas (this fee is given to the miner)
 
 ### nonce?
 
-> `optional` **nonce?**: [`Numbers`](../type-aliases/Numbers.md) \| `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\>
+> `optional` **nonce?**: `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\> \| [`Numbers`](../type-aliases/Numbers.md)
 
 Defined in: node\_modules/.pnpm/web3-eth-accounts@4.2.1/node\_modules/web3-eth-accounts/lib/commonjs/tx/types.d.ts:85
 
@@ -123,7 +123,7 @@ The transaction's nonce.
 
 ### r?
 
-> `optional` **r?**: [`Numbers`](../type-aliases/Numbers.md) \| `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\>
+> `optional` **r?**: `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\> \| [`Numbers`](../type-aliases/Numbers.md)
 
 Defined in: node\_modules/.pnpm/web3-eth-accounts@4.2.1/node\_modules/web3-eth-accounts/lib/commonjs/tx/types.d.ts:113
 
@@ -137,7 +137,7 @@ EC signature parameter.
 
 ### s?
 
-> `optional` **s?**: [`Numbers`](../type-aliases/Numbers.md) \| `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\>
+> `optional` **s?**: `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\> \| [`Numbers`](../type-aliases/Numbers.md)
 
 Defined in: node\_modules/.pnpm/web3-eth-accounts@4.2.1/node\_modules/web3-eth-accounts/lib/commonjs/tx/types.d.ts:117
 
@@ -179,7 +179,7 @@ The transaction type
 
 ### v?
 
-> `optional` **v?**: [`Numbers`](../type-aliases/Numbers.md) \| `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\>
+> `optional` **v?**: `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\> \| [`Numbers`](../type-aliases/Numbers.md)
 
 Defined in: node\_modules/.pnpm/web3-eth-accounts@4.2.1/node\_modules/web3-eth-accounts/lib/commonjs/tx/types.d.ts:109
 
@@ -193,7 +193,7 @@ EC recovery ID.
 
 ### value?
 
-> `optional` **value?**: [`Numbers`](../type-aliases/Numbers.md) \| `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\>
+> `optional` **value?**: `Uint8Array`\<[`ArrayBufferLike`](../type-aliases/ArrayBufferLike.md)\> \| [`Numbers`](../type-aliases/Numbers.md)
 
 Defined in: node\_modules/.pnpm/web3-eth-accounts@4.2.1/node\_modules/web3-eth-accounts/lib/commonjs/tx/types.d.ts:101
 

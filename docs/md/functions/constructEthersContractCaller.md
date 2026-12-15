@@ -8,7 +8,7 @@
 
 > **constructEthersContractCaller**(`__namedParameters`, `account?`): [`ContractCallerFunctions`](../interfaces/ContractCallerFunctions.md)\<[`ContractTransaction`](../-internal-/interfaces/ContractTransaction.md)\>
 
-Defined in: [src/helpers/providers/ethers.ts:33](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethers.ts#L33)
+Defined in: [src/helpers/providers/ethers.ts:34](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/ethers.ts#L34)
 
 ## Parameters
 

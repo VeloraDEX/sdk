@@ -59,7 +59,7 @@ if given `token`, the mapping will contain that token address only
 
 **requestParams**
 
-requestParams passed to fetcher, can include {signal: AbortSignal, timeout: for axios, etc.}
+requestParams passed to fetcher, can include {signal: AbortSignal, timeout: number, etc.}
 
 #### Returns
 

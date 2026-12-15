@@ -638,7 +638,7 @@ Defined in: node\_modules/.pnpm/axios@1.20.0/node\_modules/axios/index.d.ts:404
 
 #### Inherited from
 
-[`InternalAxiosRequestConfig`](InternalAxiosRequestConfig.md).[`timeout`](InternalAxiosRequestConfig.md#timeout)
+[`AxiosRequestConfig`](AxiosRequestConfig.md).[`timeout`](AxiosRequestConfig.md#timeout)
 
 ***
 

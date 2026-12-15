@@ -6,7 +6,7 @@
 
 # Interface: ContractCallerFunctions\<T\>
 
-Defined in: [src/types.ts:121](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L121)
+Defined in: [src/types.ts:129](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L129)
 
 ## Type Parameters
 
@@ -20,7 +20,7 @@ Defined in: [src/types.ts:121](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **signTypedDataCall**: [`SignTypedDataContractCallerFn`](../-internal-/type-aliases/SignTypedDataContractCallerFn.md)
 
-Defined in: [src/types.ts:124](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L124)
+Defined in: [src/types.ts:132](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L132)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types.ts:124](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **staticCall**: [`StaticContractCallerFn`](../-internal-/type-aliases/StaticContractCallerFn.md)
 
-Defined in: [src/types.ts:122](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L122)
+Defined in: [src/types.ts:130](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L130)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [src/types.ts:122](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **transactCall**: [`TransactionContractCallerFn`](../-internal-/type-aliases/TransactionContractCallerFn.md)\<`T`\>
 
-Defined in: [src/types.ts:123](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L123)
+Defined in: [src/types.ts:131](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L131)

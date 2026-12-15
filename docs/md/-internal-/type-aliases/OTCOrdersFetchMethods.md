@@ -8,4 +8,4 @@
 
 > **OTCOrdersFetchMethods** = [`GetOTCOrdersContractFunctions`](../../type-aliases/GetOTCOrdersContractFunctions.md) & [`GetOTCOrdersFunctions`](../../type-aliases/GetOTCOrdersFunctions.md) & [`BuildOTCOrderFunctions`](../../type-aliases/BuildOTCOrderFunctions.md) & [`PostOTCOrderFunctions`](../../type-aliases/PostOTCOrderFunctions.md) & [`BuildOTCOrdersTxFunctions`](../../type-aliases/BuildOTCOrdersTxFunctions.md)
 
-Defined in: [src/sdk/simple.ts:123](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L123)
+Defined in: [src/sdk/simple.ts:118](https://github.com/paraswap/paraswap-sdk/blob/master/src/sdk/simple.ts#L118)

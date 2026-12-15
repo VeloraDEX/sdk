@@ -6,7 +6,7 @@
 
 # Interface: FetcherInputBase\<URL\>
 
-Defined in: [src/types.ts:46](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L46)
+Defined in: [src/types.ts:52](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L52)
 
 ## Extended by
 
@@ -25,7 +25,7 @@ Defined in: [src/types.ts:46](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **headers?**: [`Record`](../type-aliases/Record.md)\<`string`, `string`\>
 
-Defined in: [src/types.ts:48](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L48)
+Defined in: [src/types.ts:54](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L54)
 
 ***
 
@@ -33,7 +33,7 @@ Defined in: [src/types.ts:48](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > `optional` **requestParams?**: [`RequestParameters`](../type-aliases/RequestParameters.md)
 
-Defined in: [src/types.ts:49](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L49)
+Defined in: [src/types.ts:55](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L55)
 
 ***
 
@@ -41,4 +41,4 @@ Defined in: [src/types.ts:49](https://github.com/paraswap/paraswap-sdk/blob/mast
 
 > **url**: `URL`
 
-Defined in: [src/types.ts:47](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L47)
+Defined in: [src/types.ts:53](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L53)

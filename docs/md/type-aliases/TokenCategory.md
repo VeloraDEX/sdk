@@ -8,7 +8,7 @@
 
 > **TokenCategory** = `object`
 
-Defined in: [src/types.ts:162](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L162)
+Defined in: [src/types.ts:158](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L158)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [src/types.ts:162](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **id**: `string`
 
-Defined in: [src/types.ts:163](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L163)
+Defined in: [src/types.ts:159](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L159)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/types.ts:163](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > **name**: `string`
 
-Defined in: [src/types.ts:164](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L164)
+Defined in: [src/types.ts:160](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L160)

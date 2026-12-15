@@ -8,7 +8,7 @@
 
 > **TakerPermit1Data** = `object`
 
-Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:23](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L23)
+Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:24](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L24)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:23](https://github.com/p
 
 > `optional` **amount?**: `string`
 
-Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:26](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L26)
+Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:27](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L27)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:26](https://github.com/p
 
 > **deadline**: `number` \| `bigint` \| `string`
 
-Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:25](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L25)
+Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:26](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L26)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:25](https://github.com/p
 
 > `optional` **isDaiPermit?**: `false`
 
-Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:27](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L27)
+Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:28](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L28)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:27](https://github.com/p
 
 > **signature**: `string`
 
-Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:24](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L24)
+Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:25](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L25)

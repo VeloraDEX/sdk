@@ -8,7 +8,7 @@
 
 > **TakerPermitEncodedInputParams** = `object`
 
-Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:19](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L19)
+Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:20](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L20)
 
 ## Properties
 
@@ -16,4 +16,4 @@ Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:19](https://github.com/p
 
 > **encodedPermitParams**: `string`
 
-Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:20](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L20)
+Defined in: [src/methods/otcOrders/fillOrderDirectly.ts:21](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/otcOrders/fillOrderDirectly.ts#L21)

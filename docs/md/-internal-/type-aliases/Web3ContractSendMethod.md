@@ -8,4 +8,4 @@
 
 > **Web3ContractSendMethod** = [`Contract`](../classes/Contract-2.md)\<[`ContractAbi`](ContractAbi.md)\>\[`"methods"`\]\[`string`\]
 
-Defined in: [src/helpers/providers/web3.ts:131](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/web3.ts#L131)
+Defined in: [src/helpers/providers/web3.ts:141](https://github.com/paraswap/paraswap-sdk/blob/master/src/helpers/providers/web3.ts#L141)

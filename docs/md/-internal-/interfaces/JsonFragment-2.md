@@ -6,7 +6,7 @@
 
 # Interface: JsonFragment
 
-Defined in: [src/types.ts:228](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L228)
+Defined in: [src/types.ts:224](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L224)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/types.ts:228](https://github.com/paraswap/paraswap-sdk/blob/mas
 
 > `readonly` `optional` **anonymous?**: `boolean`
 
-Defined in: [src/types.ts:242](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L242)
+Defined in: [src/types.ts:238](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L238)
 
 If the event is anonymous.
 
@@ -24,7 +24,7 @@ If the event is anonymous.
 
 > `readonly` `optional` **constant?**: `boolean`
 
-Defined in: [src/types.ts:252](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L252)
+Defined in: [src/types.ts:248](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L248)
 
 If the function is constant.
 
@@ -34,7 +34,7 @@ If the function is constant.
 
 > `readonly` `optional` **gas?**: `string`
 
-Defined in: [src/types.ts:272](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L272)
+Defined in: [src/types.ts:268](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L268)
 
 The gas limit to use when sending a transaction for this function.
 
@@ -44,7 +44,7 @@ The gas limit to use when sending a transaction for this function.
 
 > `readonly` `optional` **inputs?**: readonly [`JsonFragmentType`](JsonFragmentType-2.md)[]
 
-Defined in: [src/types.ts:262](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L262)
+Defined in: [src/types.ts:258](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L258)
 
 The input parameters.
 
@@ -54,7 +54,7 @@ The input parameters.
 
 > `readonly` `optional` **name?**: `string`
 
-Defined in: [src/types.ts:232](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L232)
+Defined in: [src/types.ts:228](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L228)
 
 The name of the error, event, function, etc.
 
@@ -64,7 +64,7 @@ The name of the error, event, function, etc.
 
 > `readonly` `optional` **outputs?**: readonly [`JsonFragmentType`](JsonFragmentType-2.md)[]
 
-Defined in: [src/types.ts:267](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L267)
+Defined in: [src/types.ts:263](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L263)
 
 The output parameters.
 
@@ -74,7 +74,7 @@ The output parameters.
 
 > `readonly` `optional` **payable?**: `boolean`
 
-Defined in: [src/types.ts:247](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L247)
+Defined in: [src/types.ts:243](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L243)
 
 If the function is payable.
 
@@ -84,7 +84,7 @@ If the function is payable.
 
 > `readonly` `optional` **stateMutability?**: `string`
 
-Defined in: [src/types.ts:257](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L257)
+Defined in: [src/types.ts:253](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L253)
 
 The mutability state of the function.
 
@@ -94,6 +94,6 @@ The mutability state of the function.
 
 > `readonly` `optional` **type?**: `string`
 
-Defined in: [src/types.ts:237](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L237)
+Defined in: [src/types.ts:233](https://github.com/paraswap/paraswap-sdk/blob/master/src/types.ts#L233)
 
 The type of the fragment (e.g. ``event``, ``"function"``, etc.)

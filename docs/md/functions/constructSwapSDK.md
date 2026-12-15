@@ -8,7 +8,7 @@
 
 > **constructSwapSDK**\<`TxResponse`\>(`config`): [`SwapSDKMethods`](../type-aliases/SwapSDKMethods.md)\<`TxResponse`\>
 
-Defined in: [src/methods/swap/index.ts:21](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/swap/index.ts#L21)
+Defined in: [src/methods/swap/index.ts:19](https://github.com/paraswap/paraswap-sdk/blob/master/src/methods/swap/index.ts#L19)
 
 ## Type Parameters
 
