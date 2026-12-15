@@ -11,7 +11,9 @@ export const constructFetcher =
   ): FetcherFunction =>
   async (params) => {
     try {
-      const { url, method, requestParams } = params;
+      const { url, method } = params;
+      // fetch has no `timeout` option, so the timeout becomes part of the signal
+      const { timeout, signal, ...requestParams } = params.requestParams ?? {};
       const body = method === 'POST' ? JSON.stringify(params.data) : null;
       // Only JSON response for POST requests
       const POSTheaders =
@@ -31,14 +33,14 @@ export const constructFetcher =
         POSTheaders ||
         apiHeaders ||
         params.headers ||
-        requestParams?.headers ||
+        requestParams.headers ||
         extra?.headers
           ? {
               ...extra?.headers,
               ...apiHeaders,
               ...POSTheaders,
               ...params.headers,
-              ...requestParams?.headers,
+              ...requestParams.headers,
             }
           : undefined;
 
@@ -47,13 +49,13 @@ export const constructFetcher =
         body,
         keepalive: extra?.keepalive,
         ...requestParams,
+        signal: signalWithTimeout(signal, timeout),
         headers,
       });
 
       const data = await response.json();
 
       if (!response.ok) {
-        // @TODO figure out if this works analogous to AxiosError, especially code ==? status
         throw new FetcherError({
           code: String(response.status),
           response: {
@@ -74,3 +76,37 @@ export const constructFetcher =
       throw new FetcherError(error);
     }
   };
+
+// a timeout of 0 means none, as in axios
+function signalWithTimeout(
+  signal: AbortSignal | undefined,
+  timeout: number | undefined
+): AbortSignal | undefined {
+  if (timeout === undefined || timeout <= 0) return signal;
+
+  if ('any' in AbortSignal && 'timeout' in AbortSignal) {
+    const timeoutSignal = AbortSignal.timeout(timeout);
+    return signal ? AbortSignal.any([signal, timeoutSignal]) : timeoutSignal;
+  }
+
+  // environments without AbortSignal.any/timeout, e.g. Safari < 17.4
+  const controller = new AbortController();
+  if (signal?.aborted) {
+    controller.abort(signal.reason);
+    return controller.signal;
+  }
+  const timer = setTimeout(
+    () =>
+      controller.abort(new DOMException('signal timed out', 'TimeoutError')),
+    timeout
+  );
+  signal?.addEventListener(
+    'abort',
+    () => {
+      clearTimeout(timer);
+      controller.abort(signal.reason);
+    },
+    { once: true }
+  );
+  return controller.signal;
+}
