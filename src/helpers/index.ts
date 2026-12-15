@@ -24,4 +24,5 @@ export {
 } from './providers/viem';
 export { constructToken } from './token';
 export { isFetcherError } from './misc';
-export type { FetcherError, FetcherErrorInterface } from './misc';
+export { FetcherError } from './misc';
+export type { FetcherErrorInterface } from './misc';
