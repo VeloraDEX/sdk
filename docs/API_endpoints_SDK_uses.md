@@ -55,8 +55,6 @@ _None._
 - `/fiat/tokens/{chainId}?category`
 - `/fiat/tokens/all?category`
 - `/fiat/tokens/categories`
-- `/users/tokens/{chainId}/{userAddress}` (deprecated)
-- `/users/tokens/{chainId}/{userAddress}/{tokenAddressOrSymbol}` (deprecated)
 
 #### POST
 
