@@ -139,18 +139,6 @@ export interface ConstructProviderFetchInput<
   contractCaller: Pick<ContractCallerFunctions<T>, D>;
 }
 
-export type TokenFromApi = Pick<
-  Token,
-  'address' | 'decimals' | 'symbol' | 'balance' | 'allowance'
->;
-
-export interface TokensApiResponse {
-  tokens: TokenFromApi[];
-}
-export interface TokenApiResponse {
-  token?: TokenFromApi;
-}
-
 export type TokenListItem = {
   chainId: number;
   address: string;

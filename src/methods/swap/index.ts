@@ -1,15 +1,13 @@
 import { constructPartialSDK, SDKConfig } from '../../sdk/partial';
 import { constructGetAdapters, GetAdaptersFunctions } from './adapters';
 import { ApproveTokenFunctions, constructApproveToken } from './approve';
-import { constructGetBalances, GetBalancesFunctions } from './balance';
 import { constructGetRate, GetRateFunctions } from './rates';
 import { constructGetSpender, GetSpenderFunctions } from './spender';
 import { constructSwapTx, GetSwapTxFunctions } from './swapTx';
 import { constructGetTokens, GetTokensFunctions } from './token';
 import { BuildTxFunctions, constructBuildTx } from './transaction';
 
-export type SwapSDKMethods<TxResponse> = GetBalancesFunctions &
-  GetTokensFunctions &
+export type SwapSDKMethods<TxResponse> = GetTokensFunctions &
   GetSpenderFunctions &
   ApproveTokenFunctions<TxResponse> &
   BuildTxFunctions &
@@ -26,7 +24,6 @@ export const constructSwapSDK = <TxResponse>(
   // include all available Swap methods
   return constructPartialSDK(
     config,
-    constructGetBalances,
     constructGetTokens,
     constructGetSpender,
     constructApproveTokenWithTxResponse,

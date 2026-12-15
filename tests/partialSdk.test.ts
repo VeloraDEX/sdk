@@ -25,11 +25,8 @@ import {
   GetTokensFunctions,
   SDKConfig,
   Web3UnpromiEvent,
-  constructGetBalances,
-  GetBalancesFunctions,
   GetAdaptersFunctions,
   GetRateFunctions,
-  isAllowance,
   SwapSide,
   GetSwapTxFunctions,
   constructSwapTx,
@@ -53,9 +50,6 @@ jest.setTimeout(30 * 1000);
 const ETH = '0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee';
 const DAI = '0x6B175474E89094C44Da98b954EedeAC495271d0F';
 // const HEX = '0x2b591e99afe9f32eaa6214f7b7629768c40eeb39';
-
-const DUMMY_ADDRESS_FOR_TESTING_ALLOWANCES =
-  '0xb9A079479A7b0F4E7F398F7ED3946bE6d9a40E79';
 
 const chainId = 1;
 const srcToken = ETH;
@@ -116,8 +110,7 @@ describe.each([
   ['fetchFetcher', fetchFetcher],
   ['axiosFetcher', axiosFetcher],
 ])('Partial SDK: fetching methods: %s', (testName, fetcher) => {
-  let sdk: GetBalancesFunctions &
-    GetAdaptersFunctions &
+  let sdk: GetAdaptersFunctions &
     GetTokensFunctions &
     GetRateFunctions &
     GetSpenderFunctions &
@@ -131,7 +124,6 @@ describe.each([
 
     sdk = constructPartialSDK(
       { chainId, fetcher, apiURL: process.env.API_URL, version: '5' },
-      constructGetBalances,
       constructGetAdapters,
       constructGetTokens,
       constructGetRate,
@@ -140,16 +132,6 @@ describe.each([
       constructSwapTx
     );
   });
-  test('getBalance', async () => {
-    try {
-      const balance = await sdk.getBalance(senderAddress, ETH);
-      expect(balance).toBeDefined();
-    } catch (error: any) {
-      // workaround for API sometimes failing on some Tokens(?)
-      expect(error.message).toMatch(/Only chainId \d+ is supported/);
-    }
-  });
-
   test('Get_Markets', async () => {
     const markets = await sdk.getAdapters();
     expect(markets.length).toBeGreaterThan(15);
@@ -355,17 +337,6 @@ describe.each([
   test('Get_Contracts', async () => {
     const contracts = await sdk.getContracts();
     expect(contracts).toMatchSnapshot(testName);
-  });
-
-  test('Get_Allowance', async () => {
-    const allowance = await sdk.getAllowance(
-      DUMMY_ADDRESS_FOR_TESTING_ALLOWANCES,
-      DAI
-    );
-
-    assert(isAllowance(allowance), 'hardcoded dummy address should be found');
-
-    expect(allowance.allowance).toEqual('123000000000000000');
   });
 
   test('Get_Adapters', async () => {

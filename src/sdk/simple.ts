@@ -3,10 +3,6 @@ import {
   GetAdaptersFunctions,
   constructGetAdapters,
 } from '../methods/swap/adapters';
-import {
-  GetBalancesFunctions,
-  constructGetBalances,
-} from '../methods/swap/balance';
 import { GetRateFunctions, constructGetRate } from '../methods/swap/rates';
 import {
   GetSpenderFunctions,
@@ -112,8 +108,7 @@ import {
   IsTokenSupportedInDeltaFunctions,
 } from '../methods/delta/isTokenSupportedInDelta';
 
-export type SwapFetchMethods = GetBalancesFunctions &
-  GetTokensFunctions &
+export type SwapFetchMethods = GetTokensFunctions &
   GetSpenderFunctions &
   BuildTxFunctions &
   GetAdaptersFunctions &
@@ -220,7 +215,6 @@ export function constructSimpleSDK(
     // include all available functions that don't need `contractCaller`
     const swap: SwapFetchMethods = constructPartialSDK(
       config,
-      constructGetBalances,
       constructGetTokens,
       constructGetSpender,
       constructBuildTx,
