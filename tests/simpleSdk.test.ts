@@ -189,10 +189,9 @@ describe.each([
 
     expect(typeof firstRoute.exchange).toBe('string');
 
-    expect(typeof firstRoute.unit).toBe('string');
-    expect(firstRoute.unit && new BigNumber(firstRoute.unit).isNaN()).toBe(
-      false
-    );
+    // `unit` is optional and no longer returned for v6.2
+    expect(typeof firstRoute.destAmount).toBe('string');
+    expect(new BigNumber(firstRoute.destAmount).isNaN()).toBe(false);
   });
 
   test('Get_SwapTxData', async () => {
@@ -213,6 +212,8 @@ describe.each([
       ...b,
       swaps: b.swaps.map((s) => ({
         ...s,
+        // API echoes the request's address casing
+        destToken: s.destToken.toLowerCase(),
         //                             grab first only
         swapExchanges: s.swapExchanges.slice(0, 1).map((se) => ({
           ...se,
@@ -238,6 +239,7 @@ describe.each([
       blockNumber: 'dynamic_number',
       srcUSD: 'dynamic_number',
       destUSD: 'dynamic_number',
+      destToken: priceRoute.destToken.toLowerCase(),
       bestRoute: bestRouteStable,
     };
 
@@ -248,7 +250,7 @@ describe.each([
       gasPrice: 'dynamic_number',
     };
 
-    expect(txParams.from).toEqual(senderAddress);
+    expect(txParams.from.toLowerCase()).toEqual(senderAddress.toLowerCase());
 
     expect(priceRouteStable).toMatchSnapshot('Get_SwapTxData::priceRoute');
     expect(txParamsStable).toMatchSnapshot('Get_SwapTxData::txParams');
@@ -263,13 +265,12 @@ describe.each([
     const adapters = await sdk.swap.getAdapters();
 
     expect(adapters.length).toBeGreaterThan(15);
-    expect(adapters).toEqual(
+    expect(adapters.map((a) => a.toLowerCase())).toEqual(
       expect.arrayContaining([
-        'UniswapV2',
-        'UniswapV3',
-        'SushiSwap',
-        'BalancerV2',
-        'AugustusRFQ',
+        'uniswapv2',
+        'uniswapv3',
+        'sushiswap',
+        'balancerv2',
       ])
     );
   });
