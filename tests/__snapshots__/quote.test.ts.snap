@@ -8,9 +8,27 @@ exports[`Quote:methods Get Fallback Market Quote for all 2`] = `
       "swaps": [
         {
           "destDecimals": 18,
-          "destToken": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "destToken": "0x6b175474e89094c44da98b954eedeac495271d0f",
           "srcDecimals": 6,
           "srcToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "swapExchanges": [
+            {
+              "data": "largerly dynamic object",
+              "destAmount": "dynamic_number",
+              "exchange": "dynamic_string",
+              "percent": 100,
+              "poolAddresses": "dynamic_array",
+              "poolIdentifiers": "dynamic_array",
+              "srcAmount": "dynamic_number",
+              "targetExchange": "0xf6e72db5454dd049d0788e411b06cfaf16853042",
+            },
+          ],
+        },
+        {
+          "destDecimals": 18,
+          "destToken": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "srcDecimals": 18,
+          "srcToken": "0x6b175474e89094c44da98b954eedeac495271d0f",
           "swapExchanges": [
             {
               "data": "largerly dynamic object",
