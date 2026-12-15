@@ -41,8 +41,13 @@ export interface ConstructBaseInput {
   chainId: number;
 }
 
-/** @description Any params that can be passed to fetcher. E.g. Axios fetcher can accept signal and timeout, fetch can accept signal */
-export type RequestParameters = { [K: string]: any; signal?: AbortSignal };
+/** @description Any params that can be passed to fetcher. Both the axios and fetch fetchers accept `signal` and `timeout` */
+export type RequestParameters = {
+  [K: string]: any;
+  signal?: AbortSignal;
+  /** @description request timeout in ms, `0` for none */
+  timeout?: number;
+};
 
 interface FetcherInputBase<URL extends string = string> {
   url: URL;

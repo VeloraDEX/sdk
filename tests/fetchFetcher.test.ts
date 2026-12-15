@@ -8,6 +8,7 @@ import {
   isFetcherError,
 } from '../src';
 import type { FetcherFunction } from '../src';
+import type { RequestParameters } from '../src/types';
 
 // the API always answers with JSON, errors included
 const routes: Record<string, { status: number; body: unknown }> = {
@@ -56,14 +57,14 @@ const axiosFetcher = constructAxiosFetcher(axios);
 const get = (
   fetcher: FetcherFunction,
   path: string,
-  requestParams?: Record<string, unknown>
+  requestParams?: RequestParameters
 ) =>
   fetcher<unknown>({ url: `${baseURL}${path}`, method: 'GET', requestParams });
 
 async function outcome(
   fetcher: FetcherFunction,
   path: string,
-  requestParams?: Record<string, unknown>
+  requestParams?: RequestParameters
 ) {
   try {
     return { data: await get(fetcher, path, requestParams) };
@@ -147,6 +148,13 @@ describe('constructFetchFetcher', () => {
     controller.abort();
     const { error } = await pending;
     expect(error).toMatchObject({ hasResponse: false });
+  });
+
+  test('types `timeout` as milliseconds', () => {
+    const valid: RequestParameters = { timeout: 5000 };
+    // @ts-expect-error timeout is a number of ms
+    const invalid: RequestParameters = { timeout: '5s' };
+    expect([valid, invalid]).toHaveLength(2);
   });
 
   test('passes the caller signal through unchanged without a timeout', async () => {
