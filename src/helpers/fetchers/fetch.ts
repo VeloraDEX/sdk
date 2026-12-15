@@ -10,6 +10,7 @@ export const constructFetcher =
     extra?: ExtraFetchParams & { keepalive?: boolean }
   ): FetcherFunction =>
   async (params) => {
+    let cleanup: (() => void) | undefined;
     try {
       const { url, method } = params;
       // fetch has no `timeout` option, so the timeout becomes part of the signal
@@ -44,12 +45,15 @@ export const constructFetcher =
             }
           : undefined;
 
+      const timed = signalWithTimeout(signal, timeout);
+      cleanup = timed.cleanup;
+
       const response = await fetch(url, {
         method,
         body,
         keepalive: extra?.keepalive,
         ...requestParams,
-        signal: signalWithTimeout(signal, timeout),
+        signal: timed.signal,
         headers,
       });
 
@@ -74,39 +78,42 @@ export const constructFetcher =
     } catch (error: any) {
       if (error instanceof FetcherError) throw error;
       throw new FetcherError(error);
+    } finally {
+      cleanup?.();
     }
   };
 
-// a timeout of 0 means none, as in axios
+type TimedSignal = { signal?: AbortSignal; cleanup: () => void };
+
+const noop = () => {};
+
+// a timeout of 0 means none, as in axios.
+// Not AbortSignal.any/timeout: their state outlives the request until the timer fires.
 function signalWithTimeout(
   signal: AbortSignal | undefined,
   timeout: number | undefined
-): AbortSignal | undefined {
-  if (timeout === undefined || timeout <= 0) return signal;
+): TimedSignal {
+  if (timeout === undefined || timeout <= 0) return { signal, cleanup: noop };
 
-  if ('any' in AbortSignal && 'timeout' in AbortSignal) {
-    const timeoutSignal = AbortSignal.timeout(timeout);
-    return signal ? AbortSignal.any([signal, timeoutSignal]) : timeoutSignal;
-  }
-
-  // environments without AbortSignal.any/timeout, e.g. Safari < 17.4
   const controller = new AbortController();
   if (signal?.aborted) {
     controller.abort(signal.reason);
-    return controller.signal;
+    return { signal: controller.signal, cleanup: noop };
   }
+
   const timer = setTimeout(
     () =>
       controller.abort(new DOMException('signal timed out', 'TimeoutError')),
     timeout
   );
-  signal?.addEventListener(
-    'abort',
-    () => {
+  const onAbort = () => controller.abort(signal?.reason);
+  signal?.addEventListener('abort', onAbort, { once: true });
+
+  return {
+    signal: controller.signal,
+    cleanup: () => {
       clearTimeout(timer);
-      controller.abort(signal.reason);
+      signal?.removeEventListener('abort', onAbort);
     },
-    { once: true }
-  );
-  return controller.signal;
+  };
 }

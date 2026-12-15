@@ -150,6 +150,21 @@ describe('constructFetchFetcher', () => {
     expect(error).toMatchObject({ hasResponse: false });
   });
 
+  test('releases the timer and caller-signal listener once the request ends', async () => {
+    const { signal } = new AbortController();
+    const addListener = jest.spyOn(signal, 'addEventListener');
+    const removeListener = jest.spyOn(signal, 'removeEventListener');
+    const clearTimer = jest.spyOn(global, 'clearTimeout');
+
+    await get(fetchFetcher, '/json', { signal, timeout: 10_000 });
+
+    const onAbort = addListener.mock.calls[0]?.[1];
+    expect(onAbort).toBeDefined();
+    expect(removeListener).toHaveBeenCalledWith('abort', onAbort);
+    expect(clearTimer).toHaveBeenCalled();
+    clearTimer.mockRestore();
+  });
+
   test('types `timeout` as milliseconds', () => {
     const valid: RequestParameters = { timeout: 5000 };
     // @ts-expect-error timeout is a number of ms
