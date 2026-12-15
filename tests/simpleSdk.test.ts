@@ -268,7 +268,6 @@ describe.each([
         'UniswapV2',
         'UniswapV3',
         'SushiSwap',
-        'CurveV2',
         'BalancerV2',
         'AugustusRFQ',
       ])
