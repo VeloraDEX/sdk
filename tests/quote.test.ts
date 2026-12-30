@@ -273,21 +273,28 @@ describe('Quote:methods', () => {
 
     const priceRoute = quote.market;
 
-    const bestRouteStable = priceRoute.bestRoute.map((b) => ({
-      ...b,
-      swaps: b.swaps.map((s) => ({
-        ...s,
-        swapExchanges: s.swapExchanges.map((se) => ({
-          ...se,
-          exchange: 'dynamic_string',
-          destAmount: 'dynamic_number',
-          data: 'largerly dynamic object',
-          poolAddresses: 'dynamic_array',
-          poolIdentifiers: 'dynamic_array',
-          srcAmount: 'dynamic_number',
-        })),
-      })),
-    }));
+    // number of routes, hops and exchanges changes with liquidity
+    const totalPercent = priceRoute.bestRoute.reduce(
+      (sum, { percent }) => sum + percent,
+      0
+    );
+    expect(totalPercent).toBeCloseTo(100);
+
+    priceRoute.bestRoute.forEach(({ swaps }) => {
+      expect(swaps[0]?.srcToken.toLowerCase()).toBe(USDC.toLowerCase());
+      expect(swaps.at(-1)?.destToken.toLowerCase()).toBe(ETH.toLowerCase());
+      swaps.forEach(({ swapExchanges }) => {
+        expect(swapExchanges.length).toBeGreaterThan(0);
+      });
+    });
+
+    const bestRouteStable = priceRoute.bestRoute
+      .map((b) => ({
+        ...b,
+        percent: 'dynamic_number',
+        swaps: 'dynamic_array',
+      }))
+      .slice(0, 1); // dynamic length, grab first only
 
     const priceRouteStable = {
       ...priceRoute,
