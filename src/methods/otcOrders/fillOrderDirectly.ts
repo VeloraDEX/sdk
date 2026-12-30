@@ -222,7 +222,8 @@ function getPublicOrderTarget(takerPermit: TakerPermitObject): string {
   );
 
   // owner (or holder) is the first word, address is its last 20 bytes
-  const owner = `0x${encodedPermitParams.slice(26, 66)}`;
+  // lowercased because providers reject mixed-case addresses with a wrong checksum
+  const owner = `0x${encodedPermitParams.slice(26, 66).toLowerCase()}`;
   assert(owner !== ZERO_ADDRESS, 'Permit owner must not be the zero address');
 
   return owner;
