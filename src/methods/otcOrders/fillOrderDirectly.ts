@@ -1,3 +1,4 @@
+import { assert } from 'ts-essentials';
 import { BASE_BUILDER_CODE_SUFFIX } from '../../helpers/buildConfig';
 import type { ExtractAbiMethodNames } from '../../helpers/misc';
 import type {
@@ -8,6 +9,7 @@ import type {
 import type { OrderData } from './buildOrder';
 import { constructGetSpender } from '../swap/spender';
 import { sanitizeOrderData } from './helpers/misc';
+import { ZERO_ADDRESS } from '../common/orders/buildOrderData';
 import {
   encodeDAIlikePermitFunctionInput,
   encodeEIP_2612PermitFunctionInput,
@@ -44,7 +46,7 @@ export type FillOTCOrcer<T> = (
   orderFillData: {
     order: OrderData;
     signature: string;
-    /** @description Permit1 data or DAI Permit data or Token.parmit() input params encoded; Permit by taker for Taker Asset with AugustusRFQ as spender */
+    /** @description Permit1 data or DAI Permit data or Token.parmit() input params encoded; Permit by taker for Taker Asset with AugustusRFQ as spender. Orders open to any taker only accept `encodedPermitParams`, and pay out to the permit's owner */
     takerPermit?: TakerPermitObject;
   },
   overrides?: TxSendOverrides,
@@ -203,6 +205,29 @@ const MinAugustusRFQAbi = [
 
 type FillOrderMethods = ExtractAbiMethodNames<typeof MinAugustusRFQAbi>;
 
+// 7 words for EIP-2612 permit() params, 8 for DAI-like, the only lengths AugustusRFQ executes
+const ENCODED_PERMIT_REGEX = /^0x(?:[\da-f]{64}){7,8}$/i;
+
+// order.taker is zero in public Orders, so the receiver has to come from the permit
+function getPublicOrderTarget(takerPermit: TakerPermitObject): string {
+  assert(
+    'encodedPermitParams' in takerPermit,
+    'Orders without a specified taker can only be filled with `takerPermit.encodedPermitParams`'
+  );
+
+  const { encodedPermitParams } = takerPermit;
+  assert(
+    ENCODED_PERMIT_REGEX.test(encodedPermitParams),
+    '`encodedPermitParams` must be encoded EIP-2612 or DAI-like permit() params'
+  );
+
+  // owner (or holder) is the first word, address is its last 20 bytes
+  const owner = `0x${encodedPermitParams.slice(26, 66)}`;
+  assert(owner !== ZERO_ADDRESS, 'Permit owner must not be the zero address');
+
+  return owner;
+}
+
 // returns whatever `contractCaller` returns
 // to allow for better versatility
 export function constructFillOTCOrder<T>(
@@ -221,11 +246,26 @@ export function constructFillOTCOrder<T>(
     overrides = {},
     requestParams
   ) => {
+    const isPublicOrder = order.taker === ZERO_ADDRESS;
+    const isEmptyPermit =
+      !!takerPermit &&
+      'encodedPermitParams' in takerPermit &&
+      takerPermit.encodedPermitParams === '0x';
+
+    // fillOrder pays out to msg.sender, no target needed
+    const isPlainFill = !takerPermit || (isPublicOrder && isEmptyPermit);
+
+    // throws before any request if there's no safe receiver
+    const target =
+      isPublicOrder && !isPlainFill
+        ? getPublicOrderTarget(takerPermit)
+        : order.taker;
+
     const AugustusRFQ = await getAugustusRFQ(requestParams);
 
     const sanitizedOrder = sanitizeOrderData(order);
 
-    if (!takerPermit) {
+    if (isPlainFill) {
       const res = await options.contractCaller.transactCall<FillOrderMethods>({
         address: AugustusRFQ,
         abi: MinAugustusRFQAbi,
@@ -269,7 +309,7 @@ export function constructFillOTCOrder<T>(
         sanitizedOrder, // order
         signature, // order.signature
         order.takerAmount, // takerTokenFillAmount, can even partially fill
-        order.taker, // target
+        target,
         permitTakerAsset,
         '0x', // permitMakerAsset, unused because hard to account for changing nonce for long running Orders
       ],
