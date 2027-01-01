@@ -45,7 +45,10 @@ export const constructContractCaller = (
       value: value?.toString(10),
     };
 
-    return contract.methods[contractMethod](...args).call(normalizedOverrides);
+    return contract.methods[contractMethod](...args).call(
+      normalizedOverrides,
+      block
+    );
   };
 
   const transactCall: TransactionContractCallerFn<Web3UnpromiEvent> = async (
